@@ -1,4 +1,4 @@
-Before you start, if you have been using vrloader based plugins/clients, I recommend backing up your game files(so you can go back to them if needed) and getting fresh game install.
+Before you start, if you have been using vrloader or vrctools based plugins/clients, I recommend backing up your game files(so you can go back to them if needed) and getting fresh game install.
 
 **NOTE:** If you have other client using `version.dll` file rename/delete it first - windows has problems with replacing `.dll` files.
 
