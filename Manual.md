@@ -1,4 +1,4 @@
-Features:
+## Features
 * Mods Menu
 * World History System
 * Safety System
