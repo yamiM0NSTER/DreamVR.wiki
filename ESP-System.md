@@ -1,0 +1,2 @@
+ESP System allows you to display contours of player capsules. It also shows players through walls. Pretty good if you need to select someone with questionable capsule location. This is generally how it looks like:
+![ESP](https://i.imgur.com/fixKppI.png)
