@@ -2,4 +2,4 @@ Portal Management System allows you to decide if you really want to enter portal
 
 [Portal Management Demonstration (Youtube)](https://youtu.be/TV9KGOk1O6E)
 
-In case someone spams infinite portals “Clear Portals” button located in [Mods Menuu](https://github.com/yamiM0NSTER/DreamVR/wiki/Mods-Menu) allows you to remove them all.
+In case someone spams infinite portals “Clear Portals” button located in [Mods Menu](https://github.com/yamiM0NSTER/DreamVR/wiki/Mods-Menu) allows you to remove them all.
