@@ -16,7 +16,7 @@
 * [Camera Menu](https://github.com/yamiM0NSTER/DreamVR/wiki/Camera-Menu)
 * [Social Page](https://github.com/yamiM0NSTER/DreamVR/wiki/Social-Page)
 * [User Profile Page](https://github.com/yamiM0NSTER/DreamVR/wiki/User-Profile-Page)
-* [QoL](https://github.com/yamiM0NSTER/DreamVR/wiki/QoL)
+* [QoL:](https://github.com/yamiM0NSTER/DreamVR/wiki/QoL)
   * [Tracker Visibility](https://github.com/yamiM0NSTER/DreamVR/wiki/Tracker-Visibility)
   * [IK Fix](https://github.com/yamiM0NSTER/DreamVR/wiki/IK-Fix)
   * [Tracking Calibration](https://github.com/yamiM0NSTER/DreamVR/wiki/Tracking-Calibration)
