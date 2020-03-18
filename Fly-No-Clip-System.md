@@ -1,3 +1,5 @@
+**NOTE:** System is a subject of overhaul and will be changed very soon.
+
 Fly/No Clip System allows you to fly both in desktop and VR. Additionally no clip allows you to go through objects and environment (with this enabled you don’t lose tracking on collision).
 In desktop mode you can use these key bindings:
 
