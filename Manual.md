@@ -12,6 +12,7 @@
 * [UI Color System](https://github.com/yamiM0NSTER/DreamVR/wiki/UI-Color-System)
 * [Mirror Settings System](https://github.com/yamiM0NSTER/DreamVR/wiki/Mirror-Settings-System)
 * [Playspace Mover](https://github.com/yamiM0NSTER/DreamVR/wiki/Playspace-Mover)
+* [Hand Panel](https://github.com/yamiM0NSTER/DreamVR/wiki/Hand-Panel)
 * [Avatar Page](https://github.com/yamiM0NSTER/DreamVR/wiki/Avatar-Page)
 * [Camera Menu](https://github.com/yamiM0NSTER/DreamVR/wiki/Camera-Menu)
 * [Social Page](https://github.com/yamiM0NSTER/DreamVR/wiki/Social-Page)
