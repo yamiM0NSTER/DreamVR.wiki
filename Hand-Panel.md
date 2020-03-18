@@ -12,4 +12,4 @@ You can:
 * change rotation of the panel in real time
 * change offset of the panel in real time
 * toggle time format between 12 and 24 hours
-* change background and text color (refer to [Changing colors](Changing colors))
+* change background and text color (refer to [Changing colors](https://github.com/yamiM0NSTER/DreamVR/wiki/todo))
