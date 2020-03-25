@@ -30,4 +30,5 @@
   * [Force normal VR mode](https://github.com/yamiM0NSTER/DreamVR/wiki/Force-normal-VR-mode)
   * [Hide name in client](https://github.com/yamiM0NSTER/DreamVR/wiki/Hide-name-in-client)
   * [Player Join Notifications](https://github.com/yamiM0NSTER/DreamVR/wiki/Player-Join-Notifications)
+  * [Avatar force clone](https://github.com/yamiM0NSTER/DreamVR/wiki/Avatar-force-clone)
   * Under the hood optimizations.
