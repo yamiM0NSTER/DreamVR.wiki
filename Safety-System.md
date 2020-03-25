@@ -4,6 +4,7 @@ Safety System provides general protection from malicious content, such as:
 * Video player attack variant 1 & variant 2
 * General malicious content on avatars (eg. shaders, particles, etc.)
 * RPC spam attacks
+* USpeaker attack variant 1 & variant 2
 
 In addition to those Dream also provides:
 * Hardware spoofer
