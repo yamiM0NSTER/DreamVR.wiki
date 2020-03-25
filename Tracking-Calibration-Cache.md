@@ -1,0 +1,1 @@
+With Dream each time you calibrate avatar, it's remembered so whenever you go back to avatar you already calibrated for it will automatically load it from memory. Dream remembers tracking only for current session (if you restart vrchat it's all reset).
