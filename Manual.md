@@ -31,4 +31,5 @@
   * [Hide name in client](https://github.com/yamiM0NSTER/DreamVR/wiki/Hide-name-in-client)
   * [Player Join Notifications](https://github.com/yamiM0NSTER/DreamVR/wiki/Player-Join-Notifications)
   * [Avatar force clone](https://github.com/yamiM0NSTER/DreamVR/wiki/Avatar-force-clone)
+  * [Tracking Calibration Cache](https://github.com/yamiM0NSTER/DreamVR/wiki/Tracking-Calibration-Cache)
   * Under the hood optimizations.
