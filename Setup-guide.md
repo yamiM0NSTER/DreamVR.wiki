@@ -9,9 +9,6 @@ Before you start, if you have been using vrloader or vrctools based plugins/clie
 * If done properly your game folder should look like this:
 ![VRChat Directory](https://i.imgur.com/juNaHqm.png)
 
-* Now launch game, you should see a message box like this:
-![No valid licences](https://i.imgur.com/GMPTV2g.png)
-
 * Go to `DreamVR\Preferences` folder and open `licenses.txt` file. Paste licence key in there.
 
 * Now your game should be ready to run with dream client.
