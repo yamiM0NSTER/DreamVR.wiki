@@ -4,7 +4,7 @@ Before you start, if you have been using vrloader or vrctools based plugins/clie
 
 **NOTE 2:** If you have modified `.dll` files in VRChat folder, dream client is not guaranteed to work. Best case is clean vrchat game files.
 
-* You need to download this package: [mega.nz](https://mega.nz/file/1pUwlSwC#5udQyLug3FQmZfK5XKsuKABuKptIUR5yjRMKj7E3O60)
+* You need to download this package: [mega.nz](https://mega.nz/file/9g1TSbJA#oWdjzOFEAmfo-7Z7HG4QIEygcN8t7jb4DcoyGb-R7OE)
 * Extract the contents to your VRChat folder (location should be similar to this): `D:\Steam\steamapps\common\VRChat`
 * If done properly your game folder should look like this:
 ![VRChat Directory](https://i.imgur.com/juNaHqm.png)
