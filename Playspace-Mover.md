@@ -2,7 +2,7 @@ This is basically what most of people were using as external program or currentl
 
 To use in game playspace mover just toggle "Playspace Mover" in Quick Menu on the very left.
 
-By default playspace mover works with right controller menu button only. If you need to reset the playspace to default in game open Movement Menu and click "Reset playspace" button.
+By default playspace mover works with right controller menu button only. If you need to reset the playspace to default in game open Comfort Menu and click "Reset playspace" button.
 
 **Custom bindings are currently limited to choosing hands it will work with.**
 
